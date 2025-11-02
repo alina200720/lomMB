@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <!-- Верхняя часть с логотипом -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:background="@color/primary_blue"
+        android:padding="16dp">
+
+        <!-- Логотип -->
+        <ImageView
+            android:id="@+id/iv_main_logo2"
+            android:layout_width="wrap_content"
+            android:layout_height="89dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="-74dp"
+            android:contentDescription="Логотип"
+            android:scaleType="fitCenter"
+            android:src="@drawable/logo2" />
+
+        <ImageView
+            android:id="@+id/iv_main_logo"
+            android:layout_width="360dp"
+            android:layout_height="104dp"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="35dp"
+            android:contentDescription="Логотип"
+            android:scaleType="fitCenter"
+            android:src="@drawable/splash_logo" />
+
+    </RelativeLayout>
+
+    <!-- Основная часть с поиском и списком -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Заголовок -->
+
+        <!-- Поле поиска -->
+
+        <TextView
+            android:id="@+id/tv_hospital_name"
+            android:layout_width="371dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="32dp"
+            android:gravity="center"
+            android:text="Контакты"
+            android:textColor="@color/black"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="20dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:background="@drawable/button_background">
+
+
+                <!-- Поле ввода для поиска -->
+                <EditText
+                    android:id="@+id/et_search"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="12dp"
+                    android:background="@null"
+                    android:hint="Поиск по названию, адресу или телефону"
+                    android:imeOptions="actionSearch"
+                    android:inputType="text"
+                    android:maxLines="1"
+                    android:padding="0dp"
+                    android:textColor="#FF333333"
+                    android:textColorHint="#FF999999"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Список больниц -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_view_contacts"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+    </LinearLayout>
+
+</LinearLayout>

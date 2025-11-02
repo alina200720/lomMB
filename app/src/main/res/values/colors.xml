@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_blue">#4C58E4</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#1C1C1C</color>
+    <color name="button_stroke">#FFCCCCCC</color>
+    <color name="button_background">#FFFFFFFF</color>
+    <color name="text_primary">#FF333333</color>
+    <color name="gray">#FF666666</color>
+    <color name="light_blue">#FFE3F2FD</color>
+</resources>
